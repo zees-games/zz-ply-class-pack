@@ -13,6 +13,24 @@ Player and bot classes for Zombie Zone, as [gs-player-class](https://github.com/
 
 The weapons are from [zz-modern-weapons](https://github.com/zees-games/zz-modern-weapons).
 
+## Download / Getting started
+
+This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
+
+```bash
+git clone https://github.com/gamespice-platform/bootstrap.git
+cd gs-bootstrap
+./bootstrap.sh
+```
+
+A ready-to-play bundle is not available yet; it is planned with the games' next release.
+
+## What's in it
+
+| What | Count | Which |
+| --- | --- | --- |
+| Classes (`provides.json`) | 6 | Heavy, Hunter, Looter, Medic, Scout, Survivor |
+
 ## Using it
 
 Zombie Zone's pack scan finds the pack through `addons/zz_ply_class_pack/spawn_provider.gd`, whose `class_cfg_root()` names `addons/zz_ply_class_pack/cfg`. That is the weakest config root: a server's `cfg/` or `cfg/server/game/game-zombie-zone/class/<id>.yml` overrides any key, and the workbench edits the same files.
