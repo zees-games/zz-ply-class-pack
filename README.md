@@ -36,6 +36,14 @@ extra:
 
 The class files are in `addons/zz_ply_class_pack/cfg/game/game-zombie-zone/class/`. They also set `description`, `stamina_drain`, `stamina_recover`, `jump_scale` and `selectable`.
 
+## Status
+
+This repository is still a big work in progress and in active development. A lot already works, but it is not ready for general release or use yet: expect rough edges, crashes and breaking changes. No dates are promised.
+
+- Models and class definitions are added progressively and quality keeps improving; see the quality note above.
+- It is meant for games built on GameSpice (see [gs-bootstrap](https://github.com/gamespice-platform/bootstrap)) and is one part of a very large codebase: many addons and many games, which is a big part of why things take time to finish and polish.
+- Report problems on the [issue tracker](https://github.com/zees-games/zz-ply-class-pack/issues).
+
 ## Credits
 
 No art is vendored. The models are the six people already in Zombie Zone, built from Kenney's Blocky Characters. The profiles are original work. See [CREDITS.md](CREDITS.md).
@@ -44,11 +52,3 @@ No art is vendored. The models are the six people already in Zombie Zone, built 
 | --- | --- | --- |
 | Person models (`skin_a` to `skin_k`) | [Kenney](https://kenney.nl/assets/blocky-characters), Blocky Characters | CC0 1.0 |
 | Class profiles and code | TMC | MIT, see [LICENSE](LICENSE) |
-
-## Status: work in progress
-
-This repository is still a big work in progress and in active development. A lot already works, but it is not ready for general release or use yet: expect rough edges, crashes and breaking changes. No dates are promised.
-
-- Models and class definitions are added progressively and quality keeps improving; see the quality note above.
-- It is meant for games built on GameSpice (see [gs-bootstrap](https://github.com/gamespice-platform/bootstrap)) and is one part of a very large codebase: many addons and many games, which is a big part of why things take time to finish and polish.
-- Report problems on the [issue tracker](https://github.com/zees-games/zz-ply-class-pack/issues).
